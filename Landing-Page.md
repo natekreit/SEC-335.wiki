@@ -5,4 +5,4 @@ Welcome to the SEC-335 landing page!
 
 
 # Other information
-[Passive Reconnaissance]
+[Passive Reconnaissance](https://github.com/natekreit/SEC-335/wiki/Passive-Reconnaissance)
