@@ -1,3 +1,4 @@
+[Back to Landing Page](https://github.com/natekreit/SEC-335/wiki/Landing-Page)
 # What is Passive Reconnaissance?
 Passive reconnaissance is the act of looking into and around a business, company, or person to find useful vulnerabilities or public information. 
 
