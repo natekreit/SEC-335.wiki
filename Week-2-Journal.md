@@ -13,7 +13,7 @@ For our port scanning activities we used different ways to find information abou
 * nmap
 
 ## Code used
-
+[portscanner.sh](https://github.com/natekreit/SEC-335/blob/main/portscanner.sh)
 
 
 ## Reflections
