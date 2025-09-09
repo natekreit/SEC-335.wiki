@@ -1,5 +1,5 @@
 [Back to Landing Page](https://github.com/natekreit/SEC-335/wiki/Landing-Page)
-# Week 1 Topics
+# Week 2 Topics
 * Port Scanning
 
 
