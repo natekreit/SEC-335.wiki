@@ -1,6 +1,10 @@
 # Description
 Nmap is a Network Mapping tool used for penetration testing and vulnerability scanning.
 
+## Examples
+* nmap -A -p [port number] [IP Address]
+* nmap -sV -p 9999 10.0.17.X
+
 
 ## Flags
 ### -p
