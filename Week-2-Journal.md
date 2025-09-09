@@ -9,7 +9,9 @@
 For our port scanning activities we used different ways to find information about host machines by looking for open ports.
 
 ### Examples
-
+* ping
+* fping
+* nmap
 
 
 ## Reflections
