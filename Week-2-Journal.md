@@ -14,6 +14,7 @@ For our port scanning activities we used different ways to find information abou
 
 ## Code used
 [portscanner.sh](https://github.com/natekreit/SEC-335/blob/main/portscanner.sh)
+I added to the default script we were given to account for IP addresses that were invalid as well as made the table look neater.
 
 
 ## Reflections
