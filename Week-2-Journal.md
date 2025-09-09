@@ -12,13 +12,6 @@ For our port scanning activities we used different ways to find information abou
 
 
 
-## Passive Reconnaissance
-### Summary
-Passive reconnaissance is the act of looking into and around a business, company, or person to find useful vulnerabilities or public information.
-
-### Examples
-* finding domains registered under the company
-* finding networks the company uses
-* finding hosts the company uses
-* finding applications or software the company uses
-* finding people related to the company you can social engineer
+## Reflections
+### Assignment 2.2 Port Scanning 2
+This assignment was very helpful for learning how to scan a host for open ports. I learned how to see what services where running on the different ports with their version. The most difficult part of this lab which was not that hard to begin with was figuring out the remote desktop connection between kali and win10. By using xfreeerdp3 this was possible. The problem I ran into was that it didn't like the input of the "!" character in the password section. Two work arounds for this problem are to put the password in quotes or to change the password.
