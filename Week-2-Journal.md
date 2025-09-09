@@ -1,16 +1,15 @@
 [Back to Landing Page](https://github.com/natekreit/SEC-335/wiki/Landing-Page)
 # Week 1 Topics
-* Rules of Engagement
-* Passive Reconnaissance
+* Port Scanning
 
 
 
-## Rules of Engagement
+## Port Scanning
 ### Summary
-These rules are the agreement you go over that is the contract for pen testing.
+For our port scanning activities we used different ways to find information about host machines by looking for open ports.
 
 ### Examples
-A plan should always be created before penetration testing, This plan works best when both parties are available to ensure there is no confusion with boundaries whether that be time constraint or physical.
+
 
 
 ## Passive Reconnaissance
