@@ -1,10 +1,9 @@
 [Back to Landing Page](https://github.com/natekreit/SEC-335/wiki/Landing-Page)
 # Week 2 Topics
-* Port Scanning
+* Host Discovery and Port Scanning
 
 
-
-## Port Scanning
+## Host Discovery and Port Scanning
 ### Summary
 For our port scanning activities we used different ways to find information about host machines by looking for open ports.
 
