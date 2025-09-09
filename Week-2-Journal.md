@@ -12,6 +12,9 @@ For our port scanning activities we used different ways to find information abou
 * fping
 * nmap
 
+## Code used
+
+
 
 ## Reflections
 ### Assignment 2.2 Port Scanning 2
