@@ -1,0 +1,1 @@
+This week I learned how to use nmap to resolve dns.
