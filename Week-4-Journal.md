@@ -1,5 +1,5 @@
 [Back to Landing Page](https://github.com/natekreit/SEC-335/wiki/Landing-Page)
-# Week 2 Topics
+# Week 4 Topics
 * Host Discovery and Port Scanning
 
 
