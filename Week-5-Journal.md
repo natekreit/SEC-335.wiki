@@ -21,8 +21,6 @@ Command above used to crack passwords to a specified websites directory.
 Command above used last week but important. Used for password cracking via ssh.
 
 
-
-
 ## Reflections
-### Assignment 2.2 Port Scanning 2
-This assignment was very helpful for learning how to scan a host for open ports. I learned how to see what services where running on the different ports with their version. The most difficult part of this lab which was not that hard to begin with was figuring out the remote desktop connection between kali and win10. By using xfreeerdp3 this was possible. The problem I ran into was that it didn't like the input of the "!" character in the password section. Two work arounds for this problem are to put the password in quotes or to change the password.
+### Lab 5.1
+This lab was helpful to better understand password cracking. Now I feel confident that if someone asked me to break into their server with the right contract and ethics involved I would understand the basics of it and be able to attempt ethically hacking into and elevating privilege.
