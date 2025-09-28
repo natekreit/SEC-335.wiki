@@ -24,3 +24,18 @@ Command above used last week but important. Used for password cracking via ssh.
 ## Reflections
 ### Lab 5.1
 This lab was helpful to better understand password cracking. Now I feel confident that if someone asked me to break into their server with the right contract and ethics involved I would understand the basics of it and be able to attempt ethically hacking into and elevating privilege.
+
+* Are your own passwords guessable?  
+I would like to think my passwords are not guessable because they are so long.
+
+* Are they repeated over multiple systems and services?  
+No, I never repeat my passwords across multiple systems to make myself more secure online.
+
+* Are they included in lists such as rockyou?  
+I have not found my passwords in any lists.
+
+* How can you improve your password tradecraft?  
+I can improve my passwords by making them more random.
+
+* What are you doing right?
+Included in all of my passwords I have alphanumeric along with random special characters. This typically makes cracking passwords take longer.
