@@ -1,10 +1,12 @@
 [Back to Landing Page](https://github.com/natekreit/SEC-335/wiki/Landing-Page)
 # Week 6 Topics
-* Password Cracking
+* Password Cracking\
+* Hashes
 
 ## Password cracking
 ### Summary
 Password cracking is more about knowing the important programs to use and how to get the results fastest. Brute forcing takes time and if not done efficiently can take a much longer amount of time to complete.
+
 
 ### Examples  
 Passwords from previous lab:  
@@ -35,6 +37,16 @@ Commands above used to use John the Ripper (JtR) to crack the hashes and get the
 
 * hashcat -mm 1800 -a 0 -o [output file] unshadowed.txt [password list file]
 Command above does the same as the JtR command.
+
+
+## Hashes
+### Summary
+Hashes are a way to encrypt a password, file, or any text. There are less secure hashes like md5 and there are more secure hashes like sha512 and sha256. The difference between these is the algorithm used to alter the original file/text. Hashes can be made even more secure when using a method called salting. Salting adds another file to the original to make the password less guessable but not impossible as seen in the lab.
+
+### Examples
+* $6$rounds=1000$poPWvLT/CfA/sxS/$lHbu1oMqRV2aM18fkFPbJw25U2.POqhonSmaUpbzPIPVKl2IxS86Qq8q9v3fYu5Y6qlWwbmqekbL3g1vtPmlQ/:19143:0:99999:7:::  
+
+The hash is broken into different sections, I used different colors to divide it better visually. But these sections can be recognized by the “$” character. The first section in red displays $6 which is used to display the hashing algorithm used. In this case the algorithm used was sha256. The second section of this hash is the options for the hash algorithm. This can be seen above in blue and is rounds=1000. This option means that the hashing algorithm occurs 1000 times every time hashing the output from the previous time. The third section is the salt as displayed in green. The salt for this specific hash is poPWvLT/CfA/sxS/. The fourth section of the hash is the password. As displayed in orange the password section for this hash is lHbu1oMqRV2aM18fkFPbJw25U2.POqhonSmaUpbzPIPVKl2IxS86Qq8q9v3fYu5Y6qlWwbmqekbL3g1vtPmlQ/. The last section gives the number of days for account and password information. This can be seen in yellow, for this specific hash it is :19143:0:99999:7:::.  
 
 
 ## Reflections
