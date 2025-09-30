@@ -15,3 +15,4 @@ Welcome to the SEC-335 landing page!
 [Nmap](https://github.com/natekreit/SEC-335/wiki/Nmap)  
 [Host Discovery](https://github.com/natekreit/SEC-335/wiki/Host-Discovery)  
 [Loot Page](https://github.com/natekreit/SEC-335/wiki/Loot-Page)  
+[Password Cracking](https://github.com/natekreit/SEC-335/wiki/Password-Cracking)
