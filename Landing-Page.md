@@ -11,5 +11,5 @@ Welcome to the SEC-335 landing page!
 # Other information
 [Passive Reconnaissance](https://github.com/natekreit/SEC-335/wiki/Passive-Reconnaissance)  
 [Nmap](https://github.com/natekreit/SEC-335/wiki/Nmap)  
-[Host Discovery](https://github.com/natekreit/SEC-335/wiki/Host-Discovery)
-[Login Page](https://github.com/natekreit/SEC-335/wiki/Login-page)
+[Host Discovery](https://github.com/natekreit/SEC-335/wiki/Host-Discovery)  
+[Login Page](https://github.com/natekreit/SEC-335/wiki/Login-page)  
