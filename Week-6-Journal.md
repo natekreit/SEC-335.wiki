@@ -20,6 +20,8 @@ Command above used to crack passwords to a specified websites directory.
 * sudo hydra -l [username] -P [passwords file] [ip address] -t 4 ssh  
 Command above used last week but important. Used for password cracking via ssh.  
 
+
+Commands from week 6 lab:
 * tail -n 3 /etc/passwd  
 Command used to display the last 3 entries in the passwd file.  
 
