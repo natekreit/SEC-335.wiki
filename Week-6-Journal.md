@@ -4,7 +4,7 @@
 
 ## Password cracking
 ### Summary
-When guessing passwords you need a possible password list to run for brute forcing a password. This may take a while so it is important that your list is as short as possible.
+Password cracking is more about knowing the important programs to use and how to get the results fastest. Brute forcing takes time and if not done efficiently can take a much longer amount of time to complete.
 
 ### Examples
 * cewl -d 1 [http://website] -w [output file]  
@@ -21,5 +21,7 @@ Command above used last week but important. Used for password cracking via ssh.
 
 
 ## Reflections
-### Lab 5.1
-This lab was helpful to better understand password cracking. Now I feel confident that if someone asked me to break into their server with the right contract and ethics involved I would understand the basics of it and be able to attempt ethically hacking into and elevating privilege.
+### Lab 6.0
+In this lab I encrypted the word "hi" using md5 hashing and sha256. The point of this lab was to understand that simple passwords even when converted into hashes can be included in known hashes lists. I copy and pasted the hashes I created and immediately the text which I used "hi" was in the top hits of my browser. This lab was to show the importance of salting hashes.
+
+### Lab 6.1
