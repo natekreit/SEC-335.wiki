@@ -8,6 +8,7 @@
 | sam.gamgee     | Not Found         | ssh     | bios     |
 | pippin         | adminPippin       | httpd   | bios     |
 | peregrin.took  | 28Peregrin        | ssh     | bios     |
+| peregrin.took  | 1Tookie           | ssh     | pippin   |
 | bilbo          | Rivendell107      | httpd   | bios     |
 | bilbo.baggins  | Frodo2013         | ssh     | bios     |
 | frodo          | 1Brandywine       | httpd   | bios     |
