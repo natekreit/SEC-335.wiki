@@ -20,6 +20,9 @@ Command above used to crack passwords to a specified websites directory.
 * sudo hydra -l [username] -P [passwords file] [ip address] -t 4 ssh  
 Command above used last week but important. Used for password cracking via ssh.
 
+* dirb http://[server ip] -r
+Command finds directories on a web server.
+
 
 ## Reflections
 ### Lab 5.1
