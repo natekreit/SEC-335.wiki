@@ -23,3 +23,6 @@ Passive reconnaissance is the act of looking into and around a business, company
 * finding hosts the company uses
 * finding applications or software the company uses
 * finding people related to the company you can social engineer
+
+## Reflection
+I need to do this.
