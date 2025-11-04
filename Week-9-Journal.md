@@ -22,6 +22,12 @@ Hashcat crack
 <img width="785" height="448" alt="image" src="https://github.com/user-attachments/assets/c42c1a6b-df61-4c9f-a443-53b5885e8e2a" />
 
 ## Administrator Compromise
+Gained administrator access.  
+
+### Root Flag
+<img width="718" height="568" alt="image" src="https://github.com/user-attachments/assets/df535d82-738c-4b8e-8947-c86d6cfe0700" />
+
+
 
 
 ## Reflection
