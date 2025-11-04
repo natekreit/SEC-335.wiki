@@ -21,6 +21,7 @@ DB page download findings
 Hashcat crack  
 <img width="785" height="448" alt="image" src="https://github.com/user-attachments/assets/c42c1a6b-df61-4c9f-a443-53b5885e8e2a" />
 
+## Administrator Compromise
 
 
 ## Reflection
