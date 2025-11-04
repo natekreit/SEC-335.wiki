@@ -49,4 +49,4 @@ After getting the root flag I was able to back into the other users (gloin) dire
 
 
 ## Reflection
-I need to do this.
+I initially had trouble finding a secondary page that worked for this target. Using the dirb command I was sure the exploitable page would be the admin page. Once I moved on from that I was fine. If the db directory was not publicly accessible I would not have been able to access the target and gain root access as quickly as I did.
