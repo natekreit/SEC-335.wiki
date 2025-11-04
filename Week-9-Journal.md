@@ -11,15 +11,21 @@ Using the command below will show the services running on the target along with 
 <img width="1575" height="833" alt="image" src="https://github.com/user-attachments/assets/d9a596ed-6b55-4f5c-9ae2-7a5246f8b9f3" />
 
 ## Foothold
-
+To find a foothold I first searched the website to see if there was any information I could find there. Upon using the dirb command as seen below the target had hidden directories. The two I searched were the admin and the db directories. I was unable to find any information in the admin one as it was asking for login information so I moved onto the db directory.  
 * `dirb https://10.0.5.31/entrance_exam/ -r -w`  
 <img width="651" height="645" alt="image" src="https://github.com/user-attachments/assets/21392584-2051-4cb3-b14a-9112f86d19ac" />  
 
-DB page download findings  
+### DB page download findings
+This is where I found a downloadable file in the DB directory, downloaded it and found a hash for the administrator account.  
 <img width="827" height="709" alt="image" src="https://github.com/user-attachments/assets/a4b76cdf-17a5-45f9-89ef-ac335ec050e1" />  
 
-Hashcat crack  
-<img width="785" height="448" alt="image" src="https://github.com/user-attachments/assets/c42c1a6b-df61-4c9f-a443-53b5885e8e2a" />
+### Hashcat crack  
+At this point I used hashcat to crack the administrators password.
+*`sudo touch testfile.txt`
+*`echo "4214db3884e9cd913b49b5b44e49ae96" > testfile.txt`
+*`hashcat -m 0 -a 0 testfile.txt /usr/share/wordlists/rockyou.txt`
+<img width="785" height="448" alt="image" src="https://github.com/user-attachments/assets/c42c1a6b-df61-4c9f-a443-53b5885e8e2a" />  
+This got me the password "Moria2Featon6".
 
 ## Root/Administrative Compromise
 Gained administrator access with the command below.  
