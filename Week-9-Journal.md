@@ -10,6 +10,12 @@ Using the command below will show the services running on the target along with 
 * `sudo nmap -A 10.0.5.31 --dns-servers 10.0.5.22`  
 <img width="1575" height="833" alt="image" src="https://github.com/user-attachments/assets/d9a596ed-6b55-4f5c-9ae2-7a5246f8b9f3" />
 
+## Foothold
+
+* `dirb https://10.0.5.31/entrance_exam/ -r -w`  
+<img width="651" height="645" alt="image" src="https://github.com/user-attachments/assets/21392584-2051-4cb3-b14a-9112f86d19ac" />
+
+
 
 ## Reflection
 I need to do this.
