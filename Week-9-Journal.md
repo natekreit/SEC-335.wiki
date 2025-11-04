@@ -16,7 +16,11 @@ Using the command below will show the services running on the target along with 
 <img width="651" height="645" alt="image" src="https://github.com/user-attachments/assets/21392584-2051-4cb3-b14a-9112f86d19ac" />  
 
 DB page download findings  
-<img width="827" height="709" alt="image" src="https://github.com/user-attachments/assets/a4b76cdf-17a5-45f9-89ef-ac335ec050e1" />
+<img width="827" height="709" alt="image" src="https://github.com/user-attachments/assets/a4b76cdf-17a5-45f9-89ef-ac335ec050e1" />  
+
+Hashcat crack  
+<img width="785" height="448" alt="image" src="https://github.com/user-attachments/assets/c42c1a6b-df61-4c9f-a443-53b5885e8e2a" />
+
 
 
 ## Reflection
