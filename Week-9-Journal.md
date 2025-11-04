@@ -20,10 +20,10 @@ This is where I found a downloadable file in the DB directory, downloaded it and
 <img width="827" height="709" alt="image" src="https://github.com/user-attachments/assets/a4b76cdf-17a5-45f9-89ef-ac335ec050e1" />  
 
 ### Hashcat crack  
-At this point I used hashcat to crack the administrators password.
-*`sudo touch testfile.txt`
-*`echo "4214db3884e9cd913b49b5b44e49ae96" > testfile.txt`
-*`hashcat -m 0 -a 0 testfile.txt /usr/share/wordlists/rockyou.txt`
+At this point I used hashcat to crack the administrators password.  
+*`sudo touch testfile.txt`  
+*`echo "4214db3884e9cd913b49b5b44e49ae96" > testfile.txt`  
+*`hashcat -m 0 -a 0 testfile.txt /usr/share/wordlists/rockyou.txt`  
 <img width="785" height="448" alt="image" src="https://github.com/user-attachments/assets/c42c1a6b-df61-4c9f-a443-53b5885e8e2a" />  
 This got me the password "Moria2Featon6".
 
