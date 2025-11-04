@@ -22,12 +22,15 @@ Hashcat crack
 <img width="785" height="448" alt="image" src="https://github.com/user-attachments/assets/c42c1a6b-df61-4c9f-a443-53b5885e8e2a" />
 
 ## Root/Administrative Compromise
-Gained administrator access.  
+Gained administrator access with the command below.  
+*`ssh Administrator@10.0.5.31`  
+Then sign in with the password discovered above `Moria2Featon6`.  
 
 ### Root Flag
 <img width="718" height="568" alt="image" src="https://github.com/user-attachments/assets/df535d82-738c-4b8e-8947-c86d6cfe0700" />
 
 ### User Flag
+After getting the root flag I was able to back into the other users (gloin) directory and obtain the flag from there as seen in the screenshot below.
 <img width="661" height="786" alt="image" src="https://github.com/user-attachments/assets/01e8055b-6cfd-46e2-a3db-c411cc6bfd95" />
 
 
