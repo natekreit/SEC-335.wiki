@@ -33,6 +33,7 @@ Gained administrator access with the command below.
 Then sign in with the password discovered above `Moria2Featon6`.  
 
 ### Root Flag
+Upon signing in I used the `ls` command to see what was available. I then realized the flag was in front of me.  
 <img width="718" height="568" alt="image" src="https://github.com/user-attachments/assets/df535d82-738c-4b8e-8947-c86d6cfe0700" />
 
 ### User Flag
