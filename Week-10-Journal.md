@@ -7,10 +7,13 @@ Using the following command I was able to find all the hosts and their hostnames
 
 
 ## Discovery Vulnerability
+Using the command below will show the services running on the target along with their ports and versions.  
+* `sudo nmap -A 10.0.5.31 --dns-servers 10.0.5.22`  
+<img width="900" height="543" alt="image" src="https://github.com/user-attachments/assets/359dd317-9f64-4c84-922d-6b477260e284" />
 
 
 ### Services
-
+* Apache httpd 2.4.52 (Port 80)
 
 
 ## Foothold
