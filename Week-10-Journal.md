@@ -1,6 +1,10 @@
 [Back to Landing Page](https://github.com/natekreit/SEC-335/wiki/Landing-Page)
 # Week 10 Journal
 ## Target IP addresses
+Using the following command I was able to find all the hosts and their hostnames. More importantly the target host. As seen below it is nancurunir.shire.org (10.0.5.28).  
+* `sudo nmap -sn 10.0.5.0/24 --dns-servers 10.0.5.22`  
+<img width="681" height="591" alt="image" src="https://github.com/user-attachments/assets/c4d5aeb9-6e1a-425e-ab5f-3875788b2bfc" />  
+
 
 ## Discovery Vulnerability
 
