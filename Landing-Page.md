@@ -9,7 +9,7 @@ Welcome to the SEC-335 landing page!
 [Week 6 Journal](https://github.com/natekreit/SEC-335/wiki/Week-6-Journal)  
 [Week 7 Journal](https://github.com/natekreit/SEC-335/wiki/Week-7-Journal)  
 [Week 9 Journal](https://github.com/natekreit/SEC-335/wiki/Week-9-Journal)  
-
+[Week 10 Journal](https://github.com/natekreit/SEC-335/wiki/Week-10-Journal)
 
 
 # Other information
