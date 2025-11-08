@@ -28,11 +28,14 @@ Using the command below will show the services running on the target along with 
 ## Root/Administrative Compromise
 
 
-### Root Flag
-
-
 ### User Flag
+I was able to go to the /home/gandalf directory at this point which held the user flag.  
+<img width="332" height="258" alt="image" src="https://github.com/user-attachments/assets/a1a5cd0a-1516-427c-9ca3-0f14fc412b4f" />  
 
+
+### Root Flag
+Using the `sudo -i` command I was able to obtain root access. This gave me the root flag.  
+<img width="359" height="163" alt="image" src="https://github.com/user-attachments/assets/769f21a7-b7dc-4aee-9cc4-35f778126c16" />  
 
 
 
