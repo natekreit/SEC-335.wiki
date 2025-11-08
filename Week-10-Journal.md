@@ -20,7 +20,7 @@ Using the command below will show the services running on the target along with 
  Using the command below I was able to find the hidden web pages.  
 * `dirb http://10.0.5.28`  
 <img width="554" height="402" alt="image" src="https://github.com/user-attachments/assets/2df6cf55-7cdd-47af-a626-02c74ecafe45" />  
-
+After accessing the original page http://10.0.5.28, I realized that the image said shall not pass. I tried this as a password on the phpmyadmin page to which I then had access to the page.
 
 ### Hashcat crack  
 
