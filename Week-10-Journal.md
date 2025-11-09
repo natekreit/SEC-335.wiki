@@ -72,3 +72,6 @@ From my understanding Set User ID is a permission setting in linux that allows y
 *World writable hunting techniques  
 Using the following command you can search the system for a specific filename or directory.  
 `find / -type f -perm /o+w 2>/dev/null | grep "what_you_are_searching_for_here"`
+
+### Lab 10.2
+For this lab we exploited Nancurinir by using password cracking skills and reverse shells.
