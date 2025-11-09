@@ -20,10 +20,23 @@ Using the command below will show the services running on the target along with 
  Using the command below I was able to find the hidden web pages.  
 * `dirb http://10.0.5.28`  
 <img width="554" height="402" alt="image" src="https://github.com/user-attachments/assets/2df6cf55-7cdd-47af-a626-02c74ecafe45" />  
+
+### Accessing phpmyadmin page
 After accessing the original page http://10.0.5.28, I realized that the image said shall not pass. I tried this as a password on the phpmyadmin page to which I then had access to the page.  
 
 <img width="496" height="362" alt="image" src="https://github.com/user-attachments/assets/a7686acc-b3e8-4dc6-a9f7-817f15dab011" />  
 With a simple google search I found that a popular ID for searchsploit with phpmyadmin was 50457. As you can see in the screenshot below I used this to get file for exploiting.  
+
+### Finding root hash
+Going into the mysql database then accessing the users I was able to edit information about the users. This included the root user.  
+<img width="671" height="606" alt="image" src="https://github.com/user-attachments/assets/d157c67b-4d79-4498-a34b-a564d7c7669a" />  
+
+After going into edit mode on the root account I found a hash under authentication string.  
+<img width="860" height="233" alt="image" src="https://github.com/user-attachments/assets/b79dabc3-db42-4df5-9c28-f3c78a176bb2" />
+
+
+
+
 <img width="518" height="148" alt="image" src="https://github.com/user-attachments/assets/3f802778-62e1-4c6e-a710-81d93f936cf8" />  
 
 
