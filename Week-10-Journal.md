@@ -41,9 +41,16 @@ To crack the hash I started by trying a website to see if it was a known passwor
 With a simple google search I found that a popular ID for searchsploit with phpmyadmin was 50457. As you can see in the screenshot below I used this to get file for exploiting.  
 <img width="518" height="148" alt="image" src="https://github.com/user-attachments/assets/3f802778-62e1-4c6e-a710-81d93f936cf8" />  
 
+### Access to the target
+In the screenshot below you can see the commands used for the backdoor exploit.  
+<img width="1242" height="281" alt="image" src="https://github.com/user-attachments/assets/4dba6598-0aa0-4151-b188-983b08d40603" />  
+This gave me access to the target as the default user www-data. As this user I used the following command along with another nc -nlvp [port] terminal running.  
+<img width="682" height="49" alt="image" src="https://github.com/user-attachments/assets/9789d5cf-4e1c-42f8-b526-b08608e63259" />  
 
 
 ## Root/Administrative Compromise
+Once I was in using the second backdoor I used the following commands to change to the user gandalf.  
+<img width="250" height="126" alt="image" src="https://github.com/user-attachments/assets/a1dcef12-5139-4d15-8e5a-dc42e0e5a82c" />
 
 
 ### User Flag
