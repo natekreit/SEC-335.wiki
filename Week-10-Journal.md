@@ -40,7 +40,7 @@ After going into edit mode on the root account I found a hash under authenticati
 <img width="518" height="148" alt="image" src="https://github.com/user-attachments/assets/3f802778-62e1-4c6e-a710-81d93f936cf8" />  
 
 
-### Hashcat crack  
+<img width="860" height="233" alt="image" src="https://github.com/user-attachments/assets/7982a0ea-3fe5-46bf-89af-345d3ac231a4" />  
 
 
 ## Root/Administrative Compromise
