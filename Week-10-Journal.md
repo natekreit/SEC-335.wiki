@@ -34,7 +34,9 @@ Going into the mysql database then accessing the users I was able to edit inform
 After going into edit mode on the root account I found a hash under authentication string.  
 <img width="860" height="233" alt="image" src="https://github.com/user-attachments/assets/b79dabc3-db42-4df5-9c28-f3c78a176bb2" />
 
-
+### Cracking root hash
+To crack the hash I started by trying a website to see if it was a known password. This saved me a little time rather than using hashcat.  
+<img width="684" height="314" alt="image" src="https://github.com/user-attachments/assets/ea4e955b-618e-4a02-bf7f-643a0f992483" />
 
 
 <img width="518" height="148" alt="image" src="https://github.com/user-attachments/assets/3f802778-62e1-4c6e-a710-81d93f936cf8" />  
