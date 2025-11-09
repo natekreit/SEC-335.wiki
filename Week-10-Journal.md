@@ -21,6 +21,7 @@ Using the command below will show the services running on the target along with 
 * `dirb http://10.0.5.28`  
 <img width="554" height="402" alt="image" src="https://github.com/user-attachments/assets/2df6cf55-7cdd-47af-a626-02c74ecafe45" />  
 After accessing the original page http://10.0.5.28, I realized that the image said shall not pass. I tried this as a password on the phpmyadmin page to which I then had access to the page.  
+
 <img width="496" height="362" alt="image" src="https://github.com/user-attachments/assets/a7686acc-b3e8-4dc6-a9f7-817f15dab011" />  
 With a simple google search I found that a popular ID for searchsploit with phpmyadmin was 50457. As you can see in the screenshot below I used this to get file for exploiting.  
 <img width="518" height="148" alt="image" src="https://github.com/user-attachments/assets/3f802778-62e1-4c6e-a710-81d93f936cf8" />  
