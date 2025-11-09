@@ -36,13 +36,12 @@ After going into edit mode on the root account I found a hash under authenticati
 
 ### Cracking root hash
 To crack the hash I started by trying a website to see if it was a known password. This saved me a little time rather than using hashcat.  
-<img width="684" height="314" alt="image" src="https://github.com/user-attachments/assets/ea4e955b-618e-4a02-bf7f-643a0f992483" />
+<img width="684" height="314" alt="image" src="https://github.com/user-attachments/assets/ea4e955b-618e-4a02-bf7f-643a0f992483" />  
 
-
+### Finding exploit
+With a simple google search I found that a popular ID for searchsploit with phpmyadmin was 50457. As you can see in the screenshot below I used this to get file for exploiting.  
 <img width="518" height="148" alt="image" src="https://github.com/user-attachments/assets/3f802778-62e1-4c6e-a710-81d93f936cf8" />  
 
-
-<img width="860" height="233" alt="image" src="https://github.com/user-attachments/assets/7982a0ea-3fe5-46bf-89af-345d3ac231a4" />  
 
 
 ## Root/Administrative Compromise
