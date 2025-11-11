@@ -3,7 +3,7 @@
 
 ### Finding possible exploits
 <img width="774" height="151" alt="image" src="https://github.com/user-attachments/assets/1807edbe-8b05-4c71-a682-0e1c70c18caf" />  
-CVE Finding the version
-<img width="533" height="295" alt="image" src="https://github.com/user-attachments/assets/1b181c29-6ab3-418d-98da-f07fdb8995b5" />
-### Finding the Exploit
-<img width="878" height="64" alt="image" src="https://github.com/user-attachments/assets/ba962eb9-16df-47b3-bfca-5fde49a435b1" />
+CVE Finding the version  
+<img width="533" height="295" alt="image" src="https://github.com/user-attachments/assets/1b181c29-6ab3-418d-98da-f07fdb8995b5" />  
+### Finding the Exploit  
+<img width="878" height="64" alt="image" src="https://github.com/user-attachments/assets/ba962eb9-16df-47b3-bfca-5fde49a435b1" />  
