@@ -43,3 +43,7 @@ I used the following commands to obtain the user-flag.txt.
 
 I used the following commands to obtain the root-flag.txt.  
 <img width="320" height="86" alt="image" src="https://github.com/user-attachments/assets/75770556-f131-4852-b989-d20b3870115d" />  
+
+
+## Reflection
+I have found that the main difference in using metasploit over hand crafted exploits is that I am saving time when using metasploit. On the other hand I feel like I am learning more when I use the hand crafted exploits.
